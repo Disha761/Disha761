@@ -52,6 +52,14 @@ Hands-on practice with Python, NumPy, Pandas, Matplotlib, and Seaborn.
 - [LinkedIn](https://linkedin.com/in/disha-joshi-828790370/)
 - [GitHub](https://github.com/Disha761)
 
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Disha761&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Disha761&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Disha761&theme=tokyonight)
 ---
 
 ⭐ *Learning, building, and improving one project at a time.*
